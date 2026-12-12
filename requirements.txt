@@ -1,0 +1,7 @@
+fastapi==0.128.*
+uvicorn[standard]==0.38.*
+pydantic[email]==2.12.*
+pydantic-settings==2.12.*
+sqlalchemy==2.0.*
+alembic==1.17.*
+psycopg[binary]==3.3.*

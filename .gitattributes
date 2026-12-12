@@ -1,0 +1,4 @@
+# В репозитории всегда LF: иначе shell-команды в Docker-образе сломаются на Windows-переносах.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
